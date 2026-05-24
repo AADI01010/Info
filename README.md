@@ -2,9 +2,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=34&duration=2500&pause=800&color=F4A6C1&center=true&vCenter=true&width=800&repeat=false&lines=Hi%2C+I'm+Aadi+Jain" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=2500&pause=800&color=F4A6C1&center=true&vCenter=true&width=900&repeat=false&lines=AIML Enthusiast" />
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aadi-jain-918678292/">LinkedIn</a> • 
